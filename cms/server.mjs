@@ -247,7 +247,7 @@ const server = http.createServer(async (req, res) => {
         const full = safeResolve(replace)
         const currentExt = path.extname(full).toLowerCase().replace('.jpeg', '.jpg')
         if (currentExt !== `.${ext}`) {
-          throw new Error(`Replacement image must be .${ext} to keep the existing filename`)
+          throw new Error(`Replacement image must be ${currentExt} to keep the existing filename`)
         }
       } else {
         const base = slugify(slugHint || originalName || PREFIX[dirKey])
