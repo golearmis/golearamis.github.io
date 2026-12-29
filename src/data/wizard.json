@@ -1,0 +1,232 @@
+{
+  "flowers": [
+    {
+      "id": "flw_red_rose",
+      "slug": "red-rose",
+      "name": {
+        "fa": "رز سرخ",
+        "en": "Red Rose"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_red_rose.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_pink_rose",
+      "slug": "pink-rose",
+      "name": {
+        "fa": "رز صورتی",
+        "en": "Pink Rose"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_pink_rose.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_tulip",
+      "slug": "tulip",
+      "name": {
+        "fa": "لاله",
+        "en": "Tulip"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_tulip.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_peony",
+      "slug": "peony",
+      "name": {
+        "fa": "پئونی",
+        "en": "Peony"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_peony.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_carnation",
+      "slug": "carnation",
+      "name": {
+        "fa": "میشم",
+        "en": "Carnation"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_carnation.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_sunflower",
+      "slug": "sunflower",
+      "name": {
+        "fa": "آفتابگردان",
+        "en": "Sunflower"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_sunflower.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_lily",
+      "slug": "lily",
+      "name": {
+        "fa": "سوسن",
+        "en": "Lily"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_lily.webp",
+      "sample": true
+    },
+    {
+      "id": "flw_seasonal_mix",
+      "slug": "seasonal-mix",
+      "name": {
+        "fa": "ترکیب گل‌های فصلی",
+        "en": "Seasonal Flower Mix"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی",
+        "en": "Design sample"
+      },
+      "image": "./images/wizard/flowers/wizard_flower_seasonal_mix.webp",
+      "sample": true
+    }
+  ],
+  "wrappings": [
+    {
+      "id": "wrap_kraft_paper",
+      "slug": "kraft-paper",
+      "name": {
+        "fa": "کاغذ کرافت",
+        "en": "Kraft Paper"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: بسته‌بندی کاغذی با ظاهری ساده و گرم",
+        "en": "Design sample: simple, warm paper wrapping"
+      },
+      "image": "./images/wizard/wrappings/wizard_wrapping_kraft_paper.webp",
+      "sample": true
+    },
+    {
+      "id": "wrap_matte_white",
+      "slug": "matte-white",
+      "name": {
+        "fa": "کاغذ سفید مات",
+        "en": "Matte White Paper"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: بسته‌بندی سفید مینیمال",
+        "en": "Design sample: clean, minimal white wrapping"
+      },
+      "image": "./images/wizard/wrappings/wizard_wrapping_matte_white.webp",
+      "sample": true
+    },
+    {
+      "id": "wrap_linen",
+      "slug": "linen",
+      "name": {
+        "fa": "پارچه کتان",
+        "en": "Linen Fabric"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: بسته‌بندی پارچه‌ای با بافت طبیعی",
+        "en": "Design sample: natural-textured fabric wrapping"
+      },
+      "image": "./images/wizard/wrappings/wizard_wrapping_linen.webp",
+      "sample": true
+    },
+    {
+      "id": "wrap_gift_box",
+      "slug": "gift-box",
+      "name": {
+        "fa": "جعبه هدیه",
+        "en": "Gift Box"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: چیدمان گل داخل جعبه",
+        "en": "Design sample: flowers arranged inside a gift box"
+      },
+      "image": "./images/wizard/wrappings/wizard_wrapping_gift_box.webp",
+      "sample": true
+    }
+  ],
+  "decorations": [
+    {
+      "id": "dec_satin_ribbon",
+      "slug": "satin-ribbon",
+      "name": {
+        "fa": "روبان ساتن",
+        "en": "Satin Ribbon"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: روبان باریک دور دسته گل",
+        "en": "Design sample: a slim ribbon tied around the bouquet"
+      },
+      "image": "./images/wizard/decorations/wizard_decoration_satin_ribbon.webp",
+      "sample": true
+    },
+    {
+      "id": "dec_greeting_card",
+      "slug": "greeting-card",
+      "name": {
+        "fa": "کارت تبریک",
+        "en": "Greeting Card"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: کارت پیام همراه گل",
+        "en": "Design sample: a message card included with the flowers"
+      },
+      "image": "./images/wizard/decorations/wizard_decoration_greeting_card.webp",
+      "sample": true
+    },
+    {
+      "id": "dec_greenery",
+      "slug": "greenery",
+      "name": {
+        "fa": "شاخه‌های سبز تزئینی",
+        "en": "Decorative Greenery"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: برگ و شاخه‌های سبز در ترکیب گل",
+        "en": "Design sample: foliage added to the arrangement"
+      },
+      "image": "./images/wizard/decorations/wizard_decoration_greenery.webp",
+      "sample": true
+    },
+    {
+      "id": "dec_ribbon_bow",
+      "slug": "ribbon-bow",
+      "name": {
+        "fa": "پاپیون تزئینی",
+        "en": "Decorative Bow"
+      },
+      "description": {
+        "fa": "نمونهٔ طراحی: پاپیون روی بسته‌بندی",
+        "en": "Design sample: a bow accent on the wrapping"
+      },
+      "image": "./images/wizard/decorations/wizard_decoration_ribbon_bow.webp",
+      "sample": true
+    }
+  ]
+}

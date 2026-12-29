@@ -1,0 +1,284 @@
+[
+  {
+    "id": "prod_peony_bouquet",
+    "slug": "peony-bouquet",
+    "categoryId": "cat_ready_bouquets",
+    "name": {
+      "fa": "دسته گل پئونی",
+      "en": "Peony Bouquet"
+    },
+    "shortDescription": {
+      "fa": "از طرح‌های آمادهٔ گلفروشی آرامیس؛ برای سفارش طرح مشابه تماس بگیرید",
+      "en": "One of Aramis Flower Shop's ready designs; contact us to order a similar one"
+    },
+    "description": {
+      "fa": "این تصویر یکی از کارهای انجام‌شده در گلفروشی آرامیس است. برای سفارش طرحی مشابه یا تغییر در انتخاب گل‌ها، رنگ‌ها و بسته‌بندی، جزئیات دلخواهتان را در فرم سفارش بنویسید تا با فروشگاه هماهنگ شود.",
+      "en": "This photo shows one of the arrangements made at Aramis Flower Shop. To order a similar design or change the flowers, colors, or wrapping, write your preferences in the order form and we will coordinate with the shop."
+    },
+    "mainImage": "./images/products/product_peony_bouquet.webp",
+    "images": [
+      "./images/products/product_peony_bouquet.webp"
+    ],
+    "tags": [
+      "bouquet",
+      "peony"
+    ],
+    "customizationInstructions": {
+      "fa": "گل‌های جایگزین، رنگ دلخواه یا نوع بسته‌بندی را بنویسید؛ هر تغییری قابل هماهنگی با فروشگاه است.",
+      "en": "Let us know any flower substitutions, preferred colors, or wrapping style; all changes can be discussed with the shop."
+    },
+    "relatedProductIds": [
+      "prod_rose_bouquet",
+      "prod_birthday_gift"
+    ],
+    "sample": false
+  },
+  {
+    "id": "prod_rose_bouquet",
+    "slug": "rose-bouquet",
+    "categoryId": "cat_ready_bouquets",
+    "name": {
+      "fa": "دسته گل رز",
+      "en": "Rose Bouquet"
+    },
+    "shortDescription": {
+      "fa": "از طرح‌های آمادهٔ گلفروشی آرامیس؛ برای سفارش طرح مشابه تماس بگیرید",
+      "en": "One of Aramis Flower Shop's ready designs; contact us to order a similar one"
+    },
+    "description": {
+      "fa": "این تصویر یکی از کارهای انجام‌شده در گلفروشی آرامیس است. برای سفارش طرحی مشابه یا تغییر در انتخاب گل‌ها، رنگ‌ها و بسته‌بندی، جزئیات دلخواهتان را در فرم سفارش بنویسید تا با فروشگاه هماهنگ شود.",
+      "en": "This photo shows one of the arrangements made at Aramis Flower Shop. To order a similar design or change the flowers, colors, or wrapping, write your preferences in the order form and we will coordinate with the shop."
+    },
+    "mainImage": "./images/products/product_rose_bouquet.webp",
+    "images": [
+      "./images/products/product_rose_bouquet.webp"
+    ],
+    "tags": [
+      "bouquet",
+      "rose"
+    ],
+    "customizationInstructions": {
+      "fa": "تغییرات دلخواه در رنگ گل، تزئینات یا بسته‌بندی را ذکر کنید.",
+      "en": "Describe any changes to flower colors, decorations, or wrapping."
+    },
+    "relatedProductIds": [
+      "prod_peony_bouquet",
+      "prod_occasion_gift"
+    ],
+    "sample": false
+  },
+  {
+    "id": "prod_spring_flower_box",
+    "slug": "spring-flower-box",
+    "categoryId": "cat_flower_boxes",
+    "name": {
+      "fa": "باکس گل بهاری",
+      "en": "Spring Flower Box"
+    },
+    "shortDescription": {
+      "fa": "از طرح‌های آمادهٔ گلفروشی آرامیس؛ برای سفارش طرح مشابه تماس بگیرید",
+      "en": "One of Aramis Flower Shop's ready designs; contact us to order a similar one"
+    },
+    "description": {
+      "fa": "این تصویر یکی از کارهای انجام‌شده در گلفروشی آرامیس است. برای سفارش طرحی مشابه یا تغییر در انتخاب گل‌ها، رنگ‌ها و بسته‌بندی، جزئیات دلخواهتان را در فرم سفارش بنویسید تا با فروشگاه هماهنگ شود.",
+      "en": "This photo shows one of the arrangements made at Aramis Flower Shop. To order a similar design or change the flowers, colors, or wrapping, write your preferences in the order form and we will coordinate with the shop."
+    },
+    "mainImage": "./images/products/product_spring_flower_box.webp",
+    "images": [
+      "./images/products/product_spring_flower_box.webp"
+    ],
+    "tags": [
+      "box"
+    ],
+    "relatedProductIds": [
+      "prod_pastel_flower_box",
+      "prod_birthday_gift"
+    ],
+    "sample": false
+  },
+  {
+    "id": "prod_pastel_flower_box",
+    "slug": "pastel-flower-box",
+    "categoryId": "cat_flower_boxes",
+    "name": {
+      "fa": "باکس گل رنگ‌های ملایم",
+      "en": "Pastel Flower Box"
+    },
+    "shortDescription": {
+      "fa": "نمونهٔ طراحی: ترکیب رنگی ملایم در جعبه گل",
+      "en": "Design sample: a soft-toned arrangement in a flower box"
+    },
+    "description": {
+      "fa": "نمونهٔ طراحی جهت نمایش چیدمان باکس گل. جزئیات و گل‌های موجود را هنگام سفارش با فروشگاه هماهنگ کنید.",
+      "en": "A design sample illustrating a boxed arrangement. Confirm available flowers and final details with the shop when ordering."
+    },
+    "mainImage": "./images/products/product_pastel_flower_box.webp",
+    "images": [
+      "./images/products/product_pastel_flower_box.webp"
+    ],
+    "tags": [
+      "sample",
+      "box",
+      "pastel"
+    ],
+    "relatedProductIds": [
+      "prod_spring_flower_box",
+      "prod_occasion_gift"
+    ],
+    "sample": true
+  },
+  {
+    "id": "prod_green_potted_plant",
+    "slug": "green-potted-plant",
+    "categoryId": "cat_indoor_plants",
+    "name": {
+      "fa": "گیاه سبز گلدانی",
+      "en": "Green Potted Plant"
+    },
+    "shortDescription": {
+      "fa": "نمونهٔ طراحی: گیاه آپارتمانی در گلدان",
+      "en": "Design sample: an indoor plant in a pot"
+    },
+    "description": {
+      "fa": "نمونهٔ طراحی برای نمایش دسته‌بندی گلدان و گیاه آپارتمانی. نوع گیاه و گلدان مناسب را می‌توانید با گلفروشی هماهنگ کنید.",
+      "en": "A design sample for the indoor plants category. Discuss the plant and pot options with the shop."
+    },
+    "mainImage": "./images/products/product_green_potted_plant.webp",
+    "images": [
+      "./images/products/product_green_potted_plant.webp",
+      "./images/products/product_green_potted_plant_2.webp"
+    ],
+    "tags": [
+      "sample",
+      "plant"
+    ],
+    "relatedProductIds": [
+      "prod_desk_plant",
+      "prod_birthday_gift"
+    ],
+    "sample": true
+  },
+  {
+    "id": "prod_desk_plant",
+    "slug": "desk-plant",
+    "categoryId": "cat_indoor_plants",
+    "name": {
+      "fa": "گیاه کوچک میز کار",
+      "en": "Small Desk Plant"
+    },
+    "shortDescription": {
+      "fa": "نمونهٔ طراحی: گیاه کوچک برای میز و فضاهای داخلی",
+      "en": "Design sample: a small plant for a desk or indoor space"
+    },
+    "description": {
+      "fa": "نمونهٔ طراحی برای نمایش گیاهان کوچک گلدانی. جزئیات نهایی با گلفروشی آرامیس هماهنگ می‌شود.",
+      "en": "A design sample for small potted plants. Final details are confirmed with Aramis Flower Shop."
+    },
+    "mainImage": "./images/products/product_desk_plant.webp",
+    "images": [
+      "./images/products/product_desk_plant.webp"
+    ],
+    "tags": [
+      "sample",
+      "plant",
+      "desk"
+    ],
+    "relatedProductIds": [
+      "prod_green_potted_plant"
+    ],
+    "sample": true
+  },
+  {
+    "id": "prod_birthday_gift",
+    "slug": "birthday-gift",
+    "categoryId": "cat_gift_arrangements",
+    "name": {
+      "fa": "بسته هدیه تولد",
+      "en": "Birthday Flower Gift"
+    },
+    "shortDescription": {
+      "fa": "از طرح‌های آمادهٔ گلفروشی آرامیس؛ برای سفارش طرح مشابه تماس بگیرید",
+      "en": "One of Aramis Flower Shop's ready designs; contact us to order a similar one"
+    },
+    "description": {
+      "fa": "این تصویر یکی از کارهای انجام‌شده در گلفروشی آرامیس است. برای سفارش طرحی مشابه یا تغییر در انتخاب گل‌ها، رنگ‌ها و بسته‌بندی، جزئیات دلخواهتان را در فرم سفارش بنویسید تا با فروشگاه هماهنگ شود.",
+      "en": "This photo shows one of the arrangements made at Aramis Flower Shop. To order a similar design or change the flowers, colors, or wrapping, write your preferences in the order form and we will coordinate with the shop."
+    },
+    "mainImage": "./images/products/product_birthday_gift.webp",
+    "images": [
+      "./images/products/product_birthday_gift.webp"
+    ],
+    "tags": [
+      "gift",
+      "birthday"
+    ],
+    "customizationInstructions": {
+      "fa": "مناسبت، پیام کارت و تغییرات دلخواه را بنویسید.",
+      "en": "Mention the occasion, card message, and any requested changes."
+    },
+    "relatedProductIds": [
+      "prod_spring_flower_box",
+      "prod_occasion_gift"
+    ],
+    "sample": false
+  },
+  {
+    "id": "prod_occasion_gift",
+    "slug": "occasion-gift",
+    "categoryId": "cat_gift_arrangements",
+    "name": {
+      "fa": "گل‌آرایی مناسبتی",
+      "en": "Occasion Arrangement"
+    },
+    "shortDescription": {
+      "fa": "از طرح‌های آمادهٔ گلفروشی آرامیس؛ برای سفارش طرح مشابه تماس بگیرید",
+      "en": "One of Aramis Flower Shop's ready designs; contact us to order a similar one"
+    },
+    "description": {
+      "fa": "این تصویر یکی از کارهای انجام‌شده در گلفروشی آرامیس است. برای سفارش طرحی مشابه یا تغییر در انتخاب گل‌ها، رنگ‌ها و بسته‌بندی، جزئیات دلخواهتان را در فرم سفارش بنویسید تا با فروشگاه هماهنگ شود.",
+      "en": "This photo shows one of the arrangements made at Aramis Flower Shop. To order a similar design or change the flowers, colors, or wrapping, write your preferences in the order form and we will coordinate with the shop."
+    },
+    "mainImage": "./images/products/product_occasion_gift.webp",
+    "images": [
+      "./images/products/product_occasion_gift.webp"
+    ],
+    "tags": [
+      "gift"
+    ],
+    "relatedProductIds": [
+      "prod_birthday_gift",
+      "prod_rose_bouquet"
+    ],
+    "sample": false
+  },
+  {
+    "id": "prod_custom_arrangement",
+    "slug": "custom-arrangement",
+    "categoryId": "cat_custom_arrangements",
+    "name": {
+      "fa": "گل‌آرایی سفارشی",
+      "en": "Custom Arrangement"
+    },
+    "shortDescription": {
+      "fa": "گل‌ها، بسته‌بندی و تزئینات را خودتان انتخاب کنید",
+      "en": "Pick your own flowers, wrapping, and decorations"
+    },
+    "description": {
+      "fa": "به جای انتخاب یک محصول آماده، می‌توانید گل‌ها، نوع بسته‌بندی و تزئینات دلخواهتان را مرحله به مرحله انتخاب کنید و درخواست خود را ارسال کنید.",
+      "en": "Instead of choosing a ready-made item, select your own flowers, wrapping, and decorations step by step, then send your request."
+    },
+    "mainImage": "./images/products/product_custom_arrangement.webp",
+    "images": [
+      "./images/products/product_custom_arrangement.webp"
+    ],
+    "tags": [
+      "custom",
+      "builder"
+    ],
+    "relatedProductIds": [
+      "prod_peony_bouquet",
+      "prod_rose_bouquet"
+    ],
+    "sample": false
+  }
+]

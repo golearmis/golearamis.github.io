@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cat_ready_bouquets",
+    "slug": "ready-bouquets",
+    "name": {
+      "fa": "دسته گل آماده",
+      "en": "Ready-made Bouquets"
+    },
+    "description": {
+      "fa": "دسته گل‌هایی که با گل‌های تازه و بسته‌بندی زیبا آماده شده‌اند.",
+      "en": "Hand-tied bouquets made with fresh flowers and thoughtful wrapping."
+    },
+    "image": "./images/categories/category_ready_bouquets.webp"
+  },
+  {
+    "id": "cat_flower_boxes",
+    "slug": "flower-boxes",
+    "name": {
+      "fa": "باکس گل",
+      "en": "Flower Boxes"
+    },
+    "description": {
+      "fa": "گل‌آرایی در جعبه‌های هدیه‌ای برای مناسبت‌ها و هدیه دادن.",
+      "en": "Arrangements presented in gift boxes for celebrations and gifting."
+    },
+    "image": "./images/categories/category_flower_boxes.webp"
+  },
+  {
+    "id": "cat_indoor_plants",
+    "slug": "indoor-plants",
+    "name": {
+      "fa": "گلدان و گیاه آپارتمانی",
+      "en": "Indoor Plants"
+    },
+    "description": {
+      "fa": "گیاهان سبز و گلدانی برای خانه و محل کار.",
+      "en": "Potted greenery to brighten a home or workspace."
+    },
+    "image": "./images/categories/category_indoor_plants.webp"
+  },
+  {
+    "id": "cat_gift_arrangements",
+    "slug": "gift-arrangements",
+    "name": {
+      "fa": "بسته‌های هدیه و مناسبتی",
+      "en": "Gift Arrangements"
+    },
+    "description": {
+      "fa": "ترکیب‌های گل و هدیه برای تولد، تشکر و لحظه‌های ویژه.",
+      "en": "Floral gift ideas for birthdays, thank-yous, and special moments."
+    },
+    "image": "./images/categories/category_gift_arrangements.webp"
+  },
+  {
+    "id": "cat_custom_arrangements",
+    "slug": "custom-arrangements",
+    "name": {
+      "fa": "گل‌آرایی سفارشی",
+      "en": "Custom Arrangements"
+    },
+    "description": {
+      "fa": "گل‌ها، بسته‌بندی و تزئینات دلخواه خودتان را انتخاب کنید.",
+      "en": "Choose your own flowers, wrapping, and decorations."
+    },
+    "image": "./images/categories/category_custom_arrangements.webp"
+  }
+]

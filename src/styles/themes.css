@@ -1,0 +1,114 @@
+/* Three color systems — switched via <html data-theme="..."> */
+
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root,
+[data-theme='garden'] {
+  --bg: #faf8f4;
+  --bg-alt: #f2f0e8;
+  --surface: #ffffff;
+  --surface-tint: #eef2e9;
+  --ink: #1f2a24;
+  --ink-soft: #3a483f;
+  --muted: #68746b;
+  --line: rgba(31, 42, 36, 0.12);
+  --accent: #3f6b4f;
+  --accent-hover: #31563e;
+  --accent-ink: #ffffff;
+  --accent-soft: #e4eee5;
+  --accent-2: #c46b7a;
+  --header-bg: rgba(250, 248, 244, 0.88);
+  --hero-tint: linear-gradient(
+    to top,
+    rgba(24, 34, 27, 0.78) 0%,
+    rgba(24, 34, 27, 0.34) 45%,
+    rgba(24, 34, 27, 0.12) 100%
+  );
+  --hero-photo-filter: saturate(1.02);
+  --map-filter: saturate(0.82) contrast(0.98);
+  --shadow: 0 20px 50px -28px rgba(31, 42, 36, 0.28);
+  --shadow-sm: 0 8px 24px -16px rgba(31, 42, 36, 0.25);
+  --grain: none;
+  --card-radius: 20px;
+}
+
+[data-theme='blush'] {
+  --bg: #fdf7f4;
+  --bg-alt: #f8ebe8;
+  --surface: #fffdfc;
+  --surface-tint: #f7e5e4;
+  --ink: #2d1f26;
+  --ink-soft: #4c3741;
+  --muted: #876f79;
+  --line: rgba(85, 45, 60, 0.14);
+  --accent: #a64b62;
+  --accent-hover: #8c3b50;
+  --accent-ink: #ffffff;
+  --accent-soft: #f9e5e8;
+  --accent-2: #b48a5a;
+  --header-bg: rgba(253, 247, 244, 0.9);
+  --hero-tint: linear-gradient(
+    to top,
+    rgba(54, 26, 38, 0.78) 0%,
+    rgba(54, 26, 38, 0.32) 48%,
+    rgba(54, 26, 38, 0.1) 100%
+  );
+  --hero-photo-filter: saturate(1.06) sepia(0.06);
+  --map-filter: sepia(0.12) saturate(0.85);
+  --shadow: 0 20px 50px -28px rgba(85, 45, 60, 0.3);
+  --shadow-sm: 0 8px 24px -16px rgba(85, 45, 60, 0.25);
+  --grain: none;
+  --card-radius: 22px;
+}
+
+[data-theme='noir'] {
+  --bg: #12100e;
+  --bg-alt: #191512;
+  --surface: #211b17;
+  --surface-tint: #2c211a;
+  --ink: #f3ece2;
+  --ink-soft: #d9cbb9;
+  --muted: #a99782;
+  --line: rgba(231, 215, 194, 0.15);
+  --accent: #a9744f;
+  --accent-hover: #c28a60;
+  --accent-ink: #16110d;
+  --accent-soft: #33261c;
+  --accent-2: #d1a97a;
+  --header-bg: rgba(18, 16, 14, 0.9);
+  --hero-tint: linear-gradient(
+    to top,
+    rgba(12, 10, 8, 0.9) 0%,
+    rgba(18, 14, 10, 0.52) 48%,
+    rgba(18, 14, 10, 0.22) 100%
+  );
+  --hero-photo-filter: sepia(0.34) saturate(0.85) brightness(0.82) contrast(1.06);
+  --map-filter: grayscale(1) invert(0.92) hue-rotate(180deg) brightness(0.92);
+  --shadow: 0 24px 60px -26px rgba(0, 0, 0, 0.85);
+  --shadow-sm: 0 10px 26px -16px rgba(0, 0, 0, 0.7);
+  /* Subtle warm walnut grain on wood-accented surfaces */
+  --grain: repeating-linear-gradient(
+    92deg,
+    rgba(169, 116, 79, 0.055) 0px,
+    rgba(169, 116, 79, 0.055) 2px,
+    transparent 2px,
+    transparent 9px,
+    rgba(209, 169, 122, 0.035) 9px,
+    rgba(209, 169, 122, 0.035) 11px,
+    transparent 11px,
+    transparent 23px
+  );
+  --card-radius: 16px;
+}
+
+/* Wood grain shows on the dark theme for the hero frame, cards and dialog */
+[data-theme='noir'] .hero,
+[data-theme='noir'] .surface-wood,
+[data-theme='noir'] .demo-panel,
+[data-theme='noir'] .footer {
+  background-image: var(--grain);
+}

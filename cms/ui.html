@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aramis — Local CMS</title>
+    <link rel="stylesheet" href="./ui.css" />
+  </head>
+  <body>
+    <header class="cms-head">
+      <div>
+        <h1>Aramis Flower Shop — Local CMS</h1>
+        <p>
+          Local-only editor for <code>src/data/*.json</code> and
+          <code>public/images/**</code>. Nothing is committed or published
+          automatically.
+        </p>
+      </div>
+      <a class="back" href="/">← Back to website</a>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="Content sections"></nav>
+
+    <main class="cms-main">
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="content"></div>
+    </main>
+
+    <script src="./ui.js" type="module"></script>
+  </body>
+</html>
